@@ -1,0 +1,23 @@
+.carousel img{
+    height: 450px;
+}
+
+
+.card img{
+    height:150px;
+}
+.loginpage{
+    height: 78vh;
+    position: relative;
+}
+
+.loginpage .temp{
+    position: absolute !important;
+    width: 100%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+tableimg{
+    
+}

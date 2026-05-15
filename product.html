@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!--  Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+
+<body>
+    <!-- header start -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Navbar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">product</a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">about</a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">blogs</a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">contact</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Dropdown
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                             </ul>
+                    </li>
+                    
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+    <div class="bg-dark container-fluid text-white sticky-top">
+        <div class="row">
+            <div class="col-md-3 fs-4 fw-bold text-center py-1">TITLE</div>
+            <div class="col-md-6 py-1">
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-warning" type="submit">Search</button>
+                </form>
+            </div>
+            <div class="col-md-3 d-flex justify-content-evenly align-items-center">
+                <a href="login.html" class="text-warning text-decoration-none fw-bold"><i class="bi bi-box-arrow-in-left fs-4"></i></a>
+                <a href="register.html" class="text-warning text-decoration-none fw-bold"><i class="bi bi-person-plus fs-4"></i></a>
+                <a href="cart.html" class="text-warning text-decoration-none fw-bold"><i class="bi bi-cart fs-4"></i></a>
+            </div>
+        </div>
+    </div>
+    <!-- header end -->
+
+    <!-- main content start -->
+     <div class="container-fluid"></div>
+     <div class="row"></div>
+     <!-- <div class="col-md-2 bg-primary">left slider</div>
+     <div class="col-md-2 bg-success">left slider</div> -->
+     <div class="col-md-3 p-4">
+        <h3 class="fs-4 text-decoration-underline text-success">Deals</h3>
+        <ul class="list-unstyled fw-bold">
+            <li><a href="">TOP DEALS</a></li>
+            <li><a href="">MOST POPULAR</a></li>
+            <li><a href="">FLASH sales</a></li>
+
+        </ul>
+
+        <h3 class=""fs-4 text-decoration-underline text-success">category</h3>
+        <div class="form-check">
+            <input type="checkbox" class="form-check-input" id="cat1">
+        <label for="cat1" class="form-label">Mobiles &smartphones</label>
+        </div>
+        <div class="form-check">
+            <input type="checkbox" class="form-check-input" id="cat2">
+            <label for="cat2" class="form-label">laptops</label>
+            </div>
+
+
+            <div class="form-check">
+            <input type="checkbox" class="form-check-input"id="cat3">
+            <label for="cat3" class="form-label">battery</label>
+</div>
+
+            <div class="form-check">
+            <input type="checkbox" class="form-check-input" id="cat4">
+            <label for="cat4" class="form-label">home &kitchen</label>
+            </div>
+
+
+            <div class="form-check">
+            <input type="checkbox" class="form-check-input" id="cat5">
+            <label for="cat5" class="form-label">price</label>
+</div>
+<div class="form-check">
+    <input type="radio" class="form-check-input" id="price1" name="price">
+    <label for="price1"> up to10000</label>
+</div>
+
+<div class="form-check">
+    <input type="radio" class="form-check-input" id="price2" name="price">
+    <label for="price2"> up to20000</label>
+</div>
+
+
+
+<div class="form-check">
+    <input type="radio" class="form-check-input" id="price3" name="price">
+    <label for="price3"> up to50000</label>
+</div>
+
+
+
+<div class="form-check">
+    <input type="radio" class="form-check-input" id="price4" name="price">
+    <label for="price4"> up to100000</label>
+</div>
+
+
+<div class="form-check">
+    <input type="radio" class="form-check-input" id="price5" name="price">
+    <label for="price5"> up to150000</label>
+</div>
+
+
+
+
+ <h3 class="fs-4 text-decoration-underline text-success">A g rating</h3>
+        <ul class="list-unstyled fw-bold">
+            <li><a href="" class="text-decoration-none text-danger"></a></li>
+            <i class="bi bi-star"></i> <i class="bi bi-star"></i><i class="bi bi-star"></i>
+
+            <li><a href="" class="text-decoration-none text-danger"></a></li>
+            <i class="bi bi-star"></i> <i class="bi bi-star"></i><i class="bi bi-star"></i>
+
+            <li><a href="" class="text-decoration-none text-danger"></a></li>
+            <i class="bi bi-star"></i> <i class="bi bi-star"></i><i class="bi bi-star-fil"></i>
+
+            <li><a href="" class="text-decoration-none text-danger"></a></li>
+            <i class="bi bi-star"></i> <i class="bi bi-star"></i><i class="bi bi-star-fill"></i>
+
+            <li><a href="" class="text-decoration-none text-danger"></a></li>
+            <i class="bi bi-star"></i> <i class="bi bi-star"></i><i class="bi bi-star-fil"></i>
+
+            <li><a href="" class="text-decoration-none text-danger"></a></li>
+            <i class="bi bi-star"></i> <i class="bi bi-star"></i><i class="bi bi-star-fil"></i>
+
+     </div>
+    <!-- main content end -->
+
+    <!-- footer start -->
+     <div class="bg-dark text-white text-center py-3">copyright2026</div>
+    <!-- footer end -->
+
+
+
+
+    <!-- Bootstrap JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!--  Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+
+<body>
+    <!-- header start -->
+   <nav class="navbar navbar-expand-lg navbar-light bg-light py-2">
+    
+            <a class="navbar-brand" href="#">Navbar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">product</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">about</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">blogs</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">contact</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Dropdown
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                        </ul>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+    <div class="bg-dark container-fluid text-white sticky-top">
+        <div class="row">
+            <div class="col-md-3 fs-4 fw-bold text-center py-1">TITLE</div>
+            <div class="col-md-6 py-1">
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-warning" type="submit">Search</button>
+                </form>
+            </div>
+            <div class="col-md-3 d-flex justify-content-evenly align-items-center">
+                <a href="login.html" class="text-warning text-decoration-none fw-bold"><i
+                        class="bi bi-box-arrow-in-left fs-4"></i></a>
+                <a href="register.html" class="text-warning text-decoration-none fw-bold"><i
+                        class="bi bi-person-plus fs-4"></i></a>
+                <a href="cart.html" class="text-warning text-decoration-none fw-bold"><i
+                        class="bi bi-cart fs-4"></i></a>
+            </div>
+        </div>
+    </div>
+    <!-- header end -->
+
+    <!-- main content start -->
+    <!-- Main Content Start -->
+    <div class="container py-2">
+    <div class="row justify-content-center align-items-center">
+
+      <div class="col-lg-7 col-xl-6">
+
+        <div class="card border-0 shadow-lg rounded-5 overflow-hidden">
+
+          <!-- Top Banner -->
+          <div class="bg-warning text-dark text-center p-4">
+            <h1 class="fw-bold mb-1">Create Account</h1>
+            <p class="mb-0">Join our community today</p>
+          </div>
+
+          <!-- Form Body -->
+          <div class="card-body p-5 bg-white">
+
+            <form>
+
+              <!-- Username -->
+              <div class="form-floating mb-4">
+                <input type="text" class="form-control" id="username" placeholder="Username">
+                <label for="username">
+                  <i class="bi bi-person me-2"></i>Username
+                </label>
+              </div>
+
+              <!-- DOB -->
+              <div class="form-floating mb-4">
+                <input type="date" class="form-control" id="dob">
+                <label for="dob">
+                  <i class="bi bi-calendar-event me-2"></i>Date of Birth
+                </label>
+              </div>
+
+                           <!-- Gender -->
+              <div class="mb-4">
+                <label class="form-label fw-semibold d-block mb-3">
+                  <i class="bi bi-gender-ambiguous me-2"></i>Select Gender
+                </label>
+
+                <div class="d-flex flex-wrap gap-4">
+
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="gender" value="male" checked>
+                    <label class="form-check-label">Male</label>
+                  </div>
+
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="gender" value="female">
+                    <label class="form-check-label">Female</label>
+                  </div>
+
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="gender" value="other">
+                    <label class="form-check-label">Other</label>
+                  </div>
+
+                </div>
+              </div>
+
+            
+
+              <!-- Login Link -->
+              <div class="text-center mt-3">
+                Already have an account?
+                <a href="login.html" class="text-decoration-none">
+                  Login
+                </a>
+              </div>
+
+            </form>
+
+          </div>
+        </div>
+      </div>
+    </div>
+</div>
+
+                  <button class="btn btn-warning w-100 rounded-0 fw-semibold text-white py-2">Submit</button>
+
+
+
+                  
+  
+
+
+
+    <!-- footer start -->
+    <div class="bg-dark text-white text-center py-3">copyright2026</div>
+    <!-- footer end -->
+
+
+
+
+    <!-- Bootstrap JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
